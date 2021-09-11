@@ -4,7 +4,15 @@
 
 1. Run the app.
 2. Using the File\Open menu, find the thumbnail cache files. The app does not start you in the correct location, you must browse to the folder yourself. The files are located in:
-`C:\Users\<username>\AppData\Local\Microsoft\Windows\Explorer` aka `%localappdata%\Microsoft\Windows\Explorer`. `<username>` represents your system user name.
+
+`C:\Users\<username>\AppData\Local\Microsoft\Windows\Explorer` 
+
+aka 
+
+`%localappdata%\Microsoft\Windows\Explorer`. 
+
+`<username>` represents your system user name.
+
 3. Select all the "thumbcache_xx.db" files which are not 1KB in size. These are all the "active" thumbnail caches.
 Here is a screenshot of my cache folder, I will ignore the _1280, _1920, and _2560 files as they are empty.
 
