@@ -1,3 +1,10 @@
+Update Sept 12,2021: [the author points out](https://github.com/thumbcacheviewer/thumbcacheviewer/issues/7) the app does not actually remove the thumbnail(s) from the cache. The only way to force a rebuild is to:
+1) Make a copy of (not rename) any files to be rebuilt
+2) Nuke or rebuild the thumbnail cache.
+
+
+***
+
 [Thumbcache Viewer](https://thumbcacheviewer.github.io/) is an application which allows you to view the contents of the Windows Explorer thumbnail cache. Here I will attempt to describe how to use the tool to remove specific file thumbnails from the cache, which will force Windows Explorer to rebuild those thumbnails. You probably do not want to have any Windows Explorer window open in icon mode for your target folder(s).
 
 *Note*: while writing this I discovered the app does not handle network paths. You will likely need to map a drive letter for a network location!
