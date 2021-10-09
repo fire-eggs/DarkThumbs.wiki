@@ -24,7 +24,7 @@ and a counter-example, which must be handled as case #1 above:
 <item href="EPUB/images/9781284157468_FC.jpg" id="cover-image" media-type="image/jpeg"/>
 ```
 
-4. _Added for V1.3_ : No useful `<meta>` tag but an `<item>` tag with an `id` value of "cover".
+4. **TBD** : No useful `<meta>` tag but an `<item>` tag with an `id` value of "cover".
 ```xml
 <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml" />
 ```
