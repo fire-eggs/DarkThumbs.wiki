@@ -33,6 +33,17 @@ Note the `href` is to an (x)html file. The cover file may be found in the refere
 <img class="cover-image" src="Images/37b858a6-f3e9-4df3-a4aa-be9255a82a21.png"/>
 ```
 
-5. None of the above. DarkThumbs will use the first image file with the name "cover".
+5. A `<manifest>` entry with an `id` value of `cover-image`. Epub V3.0 support. For example:
+```
+<manifest>
+    <item id="toc" properties="nav" href="TOC.xhtml" media-type="application/xhtml+xml"/>
+    <item id="cover-image" properties="cover-image" href="images/a-christmas-carol.jpg" media-type="image/jpeg"/>
+``` 
 
-6. None of the above. DarkThumbs will use the first image file.
+6. An ebook from "Standard Ebooks": the cover image may be a SVG file. Check to see if the SVG file has
+   an embedded, base64-encoded JPEG file. If so, decode that embedded file. [At this time, Microsoft
+   Windows doesn't provide SVG support in their image library.]
+
+7. None of the above. DarkThumbs will use the first image file with the name "cover".
+
+8. None of the above. DarkThumbs will use the first image file (obeying the "Sort" option).
